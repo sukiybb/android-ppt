@@ -1,0 +1,28 @@
+name: word_dictation
+description: 本地 PDF 词表导入 + 乱序听写 + 错题循环重听的安卓单词听写 App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_tts: ^4.2.3
+  file_picker: ^12.0.0
+  syncfusion_flutter_pdf: ^28.2.9
+  shared_preferences: ^2.3.4
+  audioplayers: ^6.8.1
+  path_provider: ^2.1.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  shaders:
+    - shaders/lens.frag
